@@ -1,0 +1,47 @@
+{
+  "name": "dsh-issue-toolkit",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "^0.2.2-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "coreyleung"
+  },
+  "keywords": [
+    "dsh",
+    "issue",
+    "bug-report"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreyleung-art/dsh-issue-toolkit.git"
+  },
+  "homepage": "https://github.com/coreyleung-art/dsh-issue-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/coreyleung-art/dsh-issue-toolkit/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=20"
+  },
+  "description": "Issue crafting toolkit：正控/负控验证 + 三段式判定，把 bug 规范化为可复现、可受理的 issue。",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ]
+}
