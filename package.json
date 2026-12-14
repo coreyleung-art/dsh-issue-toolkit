@@ -35,7 +35,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "dsh": ">=0.2.1-rc.5 <0.4.0 || >=0.3.0-0 <0.4.0",
     "node": ">=20"
   },
   "description": "Issue crafting toolkit：正控/负控验证 + 三段式判定，把 bug 规范化为可复现、可受理的 issue。",
